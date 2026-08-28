@@ -7,7 +7,7 @@ Is this particular result low/high/normal?
 What combinations of results form useful patterns?
 How should those patterns be explained to a normal person?
 
-1. Start with 4 datasets
+### 1. Start with 4 datasets
 
 bloodlens/
 │
@@ -25,7 +25,7 @@ bloodlens/
     ├── analyzer.py
     └── pattern_engine.py
 
-2. tests.csv — your main database
+### 2. tests.csv — your main database
 
 This contains one row per blood test.
 <html>
@@ -41,7 +41,7 @@ CBC002 | RBC Count | CBC | Measures red blood cell count | million/µL
 </body>
 </html>
 
-3. aliases.csv
+### 3. aliases.csv
 
 This solves one of the biggest problems you'll encounter.
 
@@ -64,7 +64,7 @@ P001 | Microcytic pattern | CBC | Combination involving smaller-than-usual red b
 </body>
 </html>
 
-
+### 4. 
 <html>
 <body>
 <!--StartFragment--><h1 data-section-id="4jvwtb" data-start="3621" data-end="3645" class="PDq2pG_selectionAnchorContainer"><span role="text">5. <code data-start="3626" data-end="3645">pattern_rules.csv</code></span><span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h1>
